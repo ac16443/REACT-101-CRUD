@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Amele",
+    "course": "React",
+    "group": "Group-3"
+      
+  },
+  {
+    "id": 2,
+    "name": "Jafar",
+    "course": "Agentic AI",
+    "group": "Group-3"
+  },
+  {
+    "id": 3,
+   "name": "Endenia",
+    "course": "NodeJS",
+    "group": "Group-3"
+  },
+ {
+    "id": 4,
+   "name": "Fre",
+    "course": "MySql",
+    "group": "Group-3"
+  },
+ {
+    "id": 5,
+   "name": "Gech",
+    "course": "AWS",
+    "group": "Group-3"
+  }
+ 
+  ]

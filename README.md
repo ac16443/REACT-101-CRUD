@@ -1,2 +1,3 @@
 # REACT-101-CRUD
 REACT basics using v19.3, Understanding react virtual DOM, components, lifecycle hooks, props,.....
+### npm create vite@latest week-17 -- --template react
