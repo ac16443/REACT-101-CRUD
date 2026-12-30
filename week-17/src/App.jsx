@@ -6,7 +6,7 @@ import Destructuring2 from './components/Destructuring/Destructuring2';
 function App() {
  
 
-  return (
+  return ( 
     <>
 
      <Destructuring1  user="Amele" role="Admin" active="true"/>
